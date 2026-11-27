@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ed">
+  <meta name="description" content="Um espaço de oração e preparação para o sacramento da reconciliação.">
+  <meta name="author" content="Preparação para a Confissão">
+  <title>Minha lista | Preparação para a Confissão</title>
+  <link rel="icon" href="logo-igreja.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="marca" href="index.html"><img src="logo-igreja.png" alt="Logo da igreja" width="66" height="52"></a>
+    <nav aria-label="Principal">
+      <a href="index.html">Exame de consciência</a>
+      <a href="oracoes.html">Orações</a>
+      <a href="meus-pecados.html" aria-current="page">Meus pecados</a>
+    </nav>
+  </div>
+</header>
+<main id="conteudo" class="pagina">
+  <span class="sobretitulo">Sua preparação pessoal</span>
+  <h1 class="pagina-titulo">Meus pecados</h1>
+  <p class="sub">Tudo o que você marcou no exame, reunido para levar ao confessionário. A lista fica só neste aparelho.</p>
+
+  <div class="acoes" id="acoes">
+    <button type="button" class="btn" id="copiar">Copiar lista</button>
+    <button type="button" class="btn sec" id="imprimir">Imprimir</button>
+    <a class="btn sec" href="index.html">Voltar ao exame</a>
+    <span class="aviso-copia" id="aviso-copia" role="status"></span>
+  </div>
+
+  <div id="lista"></div>
+
+  <div class="notas">
+    <label for="notas">Outros pecados e o que mais quiser lembrar</label>
+    <p>Algo que não estava no exame, ou uma coisa que você quer dizer ao padre com suas palavras.</p>
+    <textarea id="notas"></textarea>
+  </div>
+
+  <details class="roteiro contricao" name="contricao" data-contricao>
+    <summary>Ato de Contrição (breve)</summary>
+    <p>Meu Jesus, meu bom Jesus, que por mim morreste na cruz, perdoa os meus pecados. Já não quero mais pecar. Amém.</p>
+  </details>
+
+  <details class="roteiro contricao" name="contricao" data-contricao>
+    <summary>Ato de Contrição (simples)</summary>
+    <p>Meu Deus, eu me arrependo de todo o meu coração
+de Vos ter ofendido, porque sois bom e amável.
+Prometo, com Vossa graça,
+esforçar-me para não mais pecar.
+Meu Jesus, misericórdia.
+Amém.</p>
+  </details>
+
+  <details class="roteiro contricao" name="contricao" data-contricao>
+    <summary>Ato de Contrição (tradicional)</summary>
+    <p>Senhor meu Jesus Cristo, Deus e homem verdadeiro, Criador e Redentor meu, por serdes Vós quem sois, sumamente bom e digno de ser amado sobre todas as coisas, e porque Vos amo e estimo, pesa-me, Senhor, de todo o coração, de Vos ter ofendido. Proponho firmemente emendar-me e nunca mais Vos tornar a ofender. Espero que me perdoareis, pela Vossa infinita misericórdia. Amém.</p>
+  </details>
+
+  <details class="roteiro">
+    <summary>Como é a confissão</summary>
+    <ol>
+      <li>Faça o sinal da cruz e diga: Abençoe-me, padre, porque pequei.</li>
+      <li>Diga há quanto tempo foi sua última confissão.</li>
+      <li>Conte seus pecados. Nos graves, diga mais ou menos quantas vezes. Pode ler desta lista.</li>
+      <li>Ouça o conselho do padre e a penitência que ele pedir.</li>
+      <li>Reze o <a href="oracoes.html#ato-de-contricao">Ato de Contrição</a> e receba a absolvição.</li>
+      <li>Depois, cumpra a penitência.</li>
+    </ol>
+  </details>
+</main>
+
+<script src="dados.js"></script>
+<script src="lista.js"></script>
+
+<footer class="rodape">
+  <div class="rodape-in">
+    <span class="rodape-marca">Preparação para a Confissão</span>
+    <span>Um momento de silêncio, oração e encontro com a misericórdia de Deus.</span>
+  </div>
+</footer>
+</body>
+</html>

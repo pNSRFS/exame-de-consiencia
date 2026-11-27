@@ -1,0 +1,29 @@
+PREPARAÇÃO PARA A CONFISSÃO
+===========================
+
+ARQUIVOS
+- index.html: exame de consciência
+- oracoes.html: orações
+- meus-pecados.html: lista pessoal e anotações
+- style.css: identidade visual e layout responsivo
+- dados.js, exame.js, lista.js: conteúdo e funcionalidades
+- logo-igreja.png, papa.png: imagens fornecidas
+
+COMO ABRIR
+1. Extraia todos os arquivos da pasta ZIP.
+2. Mantenha todos os arquivos juntos na mesma pasta.
+3. Abra o arquivo index.html no navegador.
+
+PUBLICAÇÃO NA INTERNET
+Envie todos os arquivos da pasta para a hospedagem, mantendo-os juntos.
+A página inicial é index.html.
+
+PRIVACIDADE
+As marcações e anotações são salvas no armazenamento local do navegador
+(localStorage), neste aparelho e navegador. Não há envio automático para servidor.
+Se limpar os dados do navegador, as informações salvas podem ser apagadas.
+
+OBSERVAÇÃO
+Para melhor compatibilidade de armazenamento e cópia entre páginas, recomenda-se
+abrir o site por uma hospedagem ou servidor local, em vez de abrir os HTMLs
+diretamente pelo sistema de arquivos.
